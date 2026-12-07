@@ -3,200 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kamal Finance</title>
-
-<style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial,sans-serif;
-}
-
-body{
-    background:#f8fafc;
-}
-
-header{
-    background:#0f172a;
-    color:white;
-    padding:20px 8%;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-}
-
-.logo{
-    font-size:28px;
-    font-weight:bold;
-}
-
-.logo span{
-    color:#3b82f6;
-}
-
-nav a{
-    color:white;
-    text-decoration:none;
-    margin-left:25px;
-}
-
-.hero{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    padding:80px 8%;
-    min-height:85vh;
-}
-
-.hero-text{
-    max-width:600px;
-}
-
-.hero-text h1{
-    font-size:58px;
-    margin-bottom:20px;
-    color:#0f172a;
-}
-
-.hero-text p{
-    font-size:20px;
-    color:#475569;
-    margin-bottom:30px;
-    line-height:1.6;
-}
-
-.btn{
-    display:inline-block;
-    padding:15px 30px;
-    border-radius:10px;
-    text-decoration:none;
-    font-weight:bold;
-    margin-right:10px;
-}
-
-.btn-primary{
-    background:#2563eb;
-    color:white;
-}
-
-.btn-secondary{
-    border:2px solid #2563eb;
-    color:#2563eb;
-}
-
-.hero img{
-    width:500px;
-    border-radius:20px;
-}
-
-.stats{
-    padding:50px 8%;
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:20px;
-}
-
-.card{
-    background:white;
-    padding:30px;
-    border-radius:15px;
-    text-align:center;
-    box-shadow:0 2px 10px rgba(0,0,0,0.1);
-}
-
-.card h2{
-    color:#2563eb;
-    margin-bottom:10px;
-}
-
-@media(max-width:900px){
-
-.hero{
-    flex-direction:column;
-    text-align:center;
-}
-
-.hero img{
-    width:100%;
-    margin-top:30px;
-}
-
-.stats{
-    grid-template-columns:1fr;
-}
-}
-</style>
+<title>Bosh sahifa | Kamal Finance</title>
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
 <header>
-
-<div class="logo">
-Kamal <span>Finance</span>
-</div>
-
-<nav>
-<a href="#">Bosh sahifa</a>
-<a href="#">Xizmatlar</a>
-<a href="#">Narxlar</a>
-<a href="#">Kontakt</a>
-</nav>
-
+<a class="logo" href="index.html">Kamal <span>Finance</span></a>
+<button class="menu" aria-label="Menyu">☰</button>
+<nav><a href="index.html" class="active">Bosh sahifa</a><a href="xizmatlar.html">Xizmatlar</a><a href="narxlar.html">Narxlar</a><a href="kontakt.html">Kontakt</a></nav>
 </header>
-
-<section class="hero">
-
-<div class="hero-text">
-
-<h1>
-Biznesingizni rivojlantiring,
-buxgalteriyani bizga ishonib topshiring
-</h1>
-
-<p>
-Professional buxgalteriya, soliq hisobotlari va
-moliyaviy maslahat xizmatlari.
-</p>
-
-<a href="#" class="btn btn-primary">
-Bepul konsultatsiya
-</a>
-
-<a href="#" class="btn btn-secondary">
-Narxlarni ko'rish
-</a>
-
-</div>
-
-<img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200" alt="Finance">
-
-</section>
-
-<section class="stats">
-
-<div class="card">
-<h2>500+</h2>
-<p>Mamnun mijozlar</p>
-</div>
-
-<div class="card">
-<h2>99%</h2>
-<p>Muvaffaqiyat darajasi</p>
-</div>
-
-<div class="card">
-<h2>24/7</h2>
-<p>Qo'llab-quvvatlash</p>
-</div>
-
-<div class="card">
-<h2>5+</h2>
-<p>Yillik tajriba</p>
-</div>
-
-</section>
-
+<main>
+<section class="slider"><div class="track"><div class="slide"><div><h1>Biznesingizni rivojlantiring, buxgalteriyani bizga topshiring</h1><p class="lead">Buxgalteriya, soliq hisobotlari va moliyaviy maslahat xizmatlari.</p><a class="btn main" href="kontakt.html">Bepul konsultatsiya</a><a class="btn" href="narxlar.html">Narxlarni ko‘rish</a></div><img src="buxgalteriya.svg" alt=""></div><div class="slide"><div><h1>Soliq hisobotlari o‘z vaqtida</h1><p class="lead">Hisobotlarni tayyorlash va topshirishda yordam beramiz.</p><a class="btn main" href="soliq.html">Batafsil</a><a class="btn" href="kontakt.html">Bog‘lanish</a></div><img src="soliq.svg" alt=""></div><div class="slide"><div><h1>Moliyangizni aniq rejalashtiring</h1><p class="lead">Daromad, xarajat va pul oqimi bo‘yicha maslahatlar.</p><a class="btn main" href="moliya.html">Batafsil</a><a class="btn" href="kontakt.html">Bog‘lanish</a></div><img src="moliya.svg" alt=""></div></div><button class="arrow prev" aria-label="Oldingi">‹</button><button class="arrow next" aria-label="Keyingi">›</button><div class="dots"></div></section><section class="section"><h2>Xizmatlarimiz</h2><div class="grid"><a class="card" href="buxgalteriya.html"><img src="buxgalteriya.svg" alt="Buxgalteriya xizmatlari"><div><h3>Buxgalteriya xizmatlari</h3><p>Hisob-kitoblaringizni tartibli va o‘z vaqtida yuritamiz.</p><span class="more">Batafsil →</span></div></a><a class="card" href="soliq.html"><img src="soliq.svg" alt="Soliq hisobotlari"><div><h3>Soliq hisobotlari</h3><p>Hisobotlarni tayyorlash va muddatida topshirishda yordam beramiz.</p><span class="more">Batafsil →</span></div></a><a class="card" href="biznes.html"><img src="biznes.svg" alt="Biznes konsultatsiyasi"><div><h3>Biznes konsultatsiyasi</h3><p>Biznesni boshlash va yuritishdagi savollaringizga javob beramiz.</p><span class="more">Batafsil →</span></div></a><a class="card" href="moliya.html"><img src="moliya.svg" alt="Moliyaviy maslahatlar"><div><h3>Moliyaviy maslahatlar</h3><p>Pul oqimini tushunish va to‘g‘ri qaror qabul qilishga ko‘maklashamiz.</p><span class="more">Batafsil →</span></div></a></div></section><section class="section"><h2>Qanday ishlaymiz</h2><div class="grid"><div class="box"><h2>1. Murojaat</h2><p>Telefon yoki Telegram orqali bog‘lanasiz.</p></div><div class="box"><h2>2. Suhbat</h2><p>Ehtiyojingizni aniqlab, narx va muddatni kelishamiz.</p></div><div class="box"><h2>3. Ish jarayoni</h2><p>Hujjatlarni qabul qilib, xizmatni boshlaymiz.</p></div></div></section><section class="cta"><h2>Savolingiz bormi?</h2><a class="btn" href="kontakt.html">Bepul konsultatsiya</a><a class="btn" href="tel:+998700801808">Qo‘ng‘iroq qilish</a></section>
+</main>
+<footer>
+<p><a href="tel:+998700801808">+998 70 080 18 08</a> · <a href="https://t.me/Ikrom_Kamal">Telegram: @Ikrom_Kamal</a> · <a href="mailto:ikromxonkamoliddinov18@gmail.com">ikromxonkamoliddinov18@gmail.com</a></p>
+<p>Toshkent, O‘zbekiston · © 2026 Kamal Finance</p>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
