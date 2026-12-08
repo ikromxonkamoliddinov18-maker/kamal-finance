@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Налоговый калькулятор | Kamal Finance</title>
+<meta name="description" content="Kamal Finance: бухгалтерия, налоговая отчётность и финансовые консультации в Ташкенте.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<header>
+<a class="logo" href="index-ru.html">Kamal <span>Finance</span></a>
+<button class="menu" aria-label="Menu">☰</button>
+<nav><a href="index-ru.html">Главная</a><a href="xizmatlar-ru.html">Услуги</a><a href="narxlar-ru.html">Цены</a><a href="kalkulyator-ru.html" class=active>Калькулятор</a><a href="blog-ru.html">Блог</a><a href="haqida-ru.html">Обо мне</a><a href="kontakt-ru.html">Контакты</a><a class="lang" href="kalkulyator.html">UZ</a></nav>
+</header>
+<main>
+<section class="section top"><h1>Налоговый калькулятор</h1><p class="lead">Введите сумму, результат появится сразу.</p></section><section class="section"><div class="grid calc">
+<div class="box" id="qqs"><h3>НДС (12%)</h3><label>Сумма, сум<input type="number" min="0" name="sum" inputmode="numeric"></label>
+<label>Действие<select name="mode"><option value="add">Начислить сверху</option><option value="in">Выделить из суммы</option></select></label><output aria-live="polite"></output></div>
+<div class="box" id="aylanma"><h3>Налог с оборота</h3><label>Годовой оборот, сум<input type="number" min="0" name="sum" inputmode="numeric"></label>
+<label>Форма<select name="mode"><option value="ytt">ИП (1%)</option><option value="mchj">ООО (4%)</option></select></label><output aria-live="polite"></output></div>
+<div class="box" id="maosh"><h3>Зарплата</h3><label>Начисленная зарплата, сум<input type="number" min="0" name="sum" inputmode="numeric"></label><output aria-live="polite"></output></div>
+</div><p class="note">Расчёт ориентировочный. Ставки на декабрь 2026 года. Льготы, регион и вид деятельности не учтены: например, в розничной торговле ставка может отличаться. Точную сумму проверьте у специалиста или в налоговой.</p></section><section class="cta"><h2>Есть вопрос?</h2><a class="btn" href="kontakt-ru.html">Бесплатная консультация</a><a class="btn" href="tel:+998700801808">Позвонить</a></section>
+</main>
+<footer>
+<p><a href="tel:+998700801808">+998 70 080 18 08</a> · <a href="https://t.me/Ikrom_Kamal">Telegram: @Ikrom_Kamal</a> · <a href="mailto:ikromxonkamoliddinov18@gmail.com">ikromxonkamoliddinov18@gmail.com</a></p>
+<p>Ташкент, Узбекистан · <a href="maxfiylik-ru.html">Политика конфиденциальности</a> · © 2026 Kamal Finance</p>
+</footer>
+<script src="script.js?v=4"></script>
+</body>
+</html>
