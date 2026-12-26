@@ -50,3 +50,17 @@ output{display:block;margin-top:14px;padding:14px;border-radius:14px;background:
 footer{background:#0b1228;color:#cbd5e1;text-align:center;padding:28px 6%;font-size:14px}footer a:hover{color:#60a5fa}
 @media(max-width:1180px){.menu{display:block}nav{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:12px;padding-top:8px}nav.open{display:flex}}
 @media(max-width:800px){.slide{flex-direction:column;text-align:center;padding:34px 8% 68px}.slide img{width:100%}.arrow{display:none}h1{font-size:30px}.two{grid-template-columns:1fr}}
+
+/* Korporativ uslub */
+:root{--n:#0b1f3a;--g:#b08d45}
+h1,h2,.price{font-family:'Lora',Georgia,serif!important;color:var(--n)}
+header{background:var(--n);color:#fff;border-bottom:3px solid var(--g)}nav,.menu{color:#e8eaed}nav a:hover,nav a.active,.logo span{color:#d9b96e}.logo::after{color:#c5cbd5}.lang{border-color:#5b6b85}
+.section h2::after{content:'';display:block;width:56px;height:3px;background:var(--g);margin-top:10px}
+.slider{background:linear-gradient(120deg,#f4f6fa,#e9edf5)}.slide img{box-shadow:16px 16px 0 var(--n)}
+.btn{border-radius:6px;color:var(--n);border-color:var(--n)}.btn.main,.btn.main:hover{background:var(--n);border-color:var(--n);color:#fff}.btn.main:hover{background:#173a68}
+.card,.box,details{border-radius:8px;border-color:#e3e7ee;box-shadow:0 6px 20px rgba(11,31,58,.06)}.box{border-top:3px solid var(--g)}.more{color:#8a6a24}
+.plan{padding:34px 28px;position:relative}.price{font-size:36px;border-block:1px solid #e3e7ee;padding:16px 0}.price em{display:block;font:600 11px/2 system-ui;letter-spacing:.14em;text-transform:uppercase;color:#8a6a24}
+.box.plan ul{list-style:none;padding:0}.plan li::before{content:'✓ ';color:var(--g);font-weight:700}
+.plan.best{background:var(--n);border:2px solid var(--g);color:#fff}.plan.best :is(h3,p,li,.price,small,em){color:#fff!important}.plan.best .btn.main{background:var(--g);border-color:var(--g);color:var(--n)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--g);margin-top:24px;border:1px solid var(--g)}.stats div{background:#fff;padding:18px}.stats b{display:block;font:700 22px 'Lora',serif;color:var(--n)}.stats span{font-size:13px;color:#5f6368}
+.cta{background:var(--n);color:#fff}.cta h2{color:#fff}.cta h2::after{margin-inline:auto}.cta .btn{background:#fff}
