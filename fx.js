@@ -1,5 +1,5 @@
 (function(){
-var STATS_URL=''; // Apps Script havolasini shu qo'shtirnoq ichiga qo'ying
+var STATS_URL='var STATS_URL='https://script.google.com/macros/s/AKfycbyt2U-xEf4LOzywHMRkbszbBjfZUAlsXcpyyPq73iJgCT5YM9LbnNU6V_CvoWsHsjYJ/exec';'; // Apps Script havolasini shu qo'shtirnoq ichiga qo'ying
 var d=document,ru=d.documentElement.lang==='ru',calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 function add(tag,cls,text){var e=d.createElement(tag);e.className=cls;e.textContent=text||'';d.body.appendChild(e);return e}
 var tg=add('a','tg','✈ Telegram');tg.href='https://t.me/Ikrom_Kamal';tg.target='_blank';tg.rel='noopener';
